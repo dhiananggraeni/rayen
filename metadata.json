@@ -1,0 +1,6 @@
+{
+  "name": "DiaCare AI",
+  "description": "Media edukasi pengelolaan Diabetes Melitus, senam kaki diabetik, skrining risiko, pemantauan kesehatan harian, dan analisis visual perawatan luka berbasis AI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
